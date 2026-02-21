@@ -1,0 +1,45 @@
+todos son ejercicios de python 
+
+ejercico diccionario 
+nota = {"Matematicas": 4, "física": 4.5, "Estudiante": "Manuela"} # Crea un diccionario con claves y valores
+print(nota.get("Fisica", "clave no encontrada")) # Imprime el valor asociado a la clave "física"
+
+#for clave,valor in nota.items(): # Itera sobre cada clave y valor del diccionario
+    #print(f"campo: {clave} -> contenido: {valor}") # Imprime cada clave y su valor asociado con un formato específico
+
+ejercicio 1 
+nombre = " Manuela "
+edad = 21
+edad_2 = " 21 "
+
+hobbie = input ("Cuál es tu hobby?"+ nombre )
+horas_hobbie = int(input("Cuantas horas le dedicas a tu hobby?" +hobbie))
+
+print(type(hobbie))
+print(type(horas_hobbie))
+
+ejercicio listas 
+nombre = " Manuela "
+edad = 21
+edad_2 = " 21 "
+
+hobbie = input ("Cuál es tu hobby?"+ nombre )
+horas_hobbie = int(input("Cuantas horas le dedicas a tu hobby?" +hobbie))
+
+print(type(hobbie))
+print(type(horas_hobbie))
+
+ejercicio 2 
+nombre, altura, edad = " ", " ", " "
+
+print(type(nombre))  
+print(type(edad))   
+print(type(altura)) 
+
+nombre = input("Cuál es tu nombre? ") #tipo de dato letra 
+edad = int(input("Cuál es tu edad? "))  #tipo de dato numero entero
+altura = float(input("Cuál es tu altura? ")) #tipo de dato numero decimal
+
+print(type(nombre))
+print(type(edad))   
+print(type(altura))

@@ -1,0 +1,1 @@
+edad input ("cuantos años tienes?")
